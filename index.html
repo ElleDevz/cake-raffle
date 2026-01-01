@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Raffle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎂 Cake Raffle 🎂</h1>
+        
+        <div class="input-section">
+            <input type="text" id="nameInput" placeholder="Enter participant name" />
+            <button id="addBtn">Add Participant</button>
+        </div>
+
+        <div class="participants-section">
+            <h3>Participants</h3>
+            <ul id="participantsList"></ul>
+        </div>
+
+        <button id="drawBtn">Draw Winner!</button>
+
+        <div id="winnerSection" style="display: none;">
+            <h2>🎉 Winner 🎉</h2>
+            <p id="winnerName"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
